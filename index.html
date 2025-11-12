@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <title>Profil Pribadi Saya</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f0f0f0;
+        }
+        .section-container {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .profil-img {
+            border: 5px solid #333;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <header class="section-container" id="profil-header" title="Bagian Awal Profil">
+        <h1>Profil Pribadi Saya</h1>
+        
+        <img src="aisyaaaaaa.jpg" alt="Foto Profil Mahasiswa" width="150" class="profil-img" id="foto-mahasiswa">
+        
+        <p class="identitas-teks" title="Informasi Nama">
+            <strong>Nama Lengkap:</strong> Aisyah Nazhifah M. Thahir
+        </p>
+        <p class="identitas-teks" title="Informasi NIM">
+            <strong>NIM:</strong> 246270023
+        </p>
+        <p class="identitas-teks" title="Informasi Hobi">
+            <strong>Hobi:</strong> Main game
+        </p>
+    </header>
+
+    <section class="section-container" id="biodata-section" title="Detail Biodata">
+        <h2>Tabel Biodata Sederhana</h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Keterangan</th>
+                    <th>Detail</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Nama</td>
+                    <td>Aisyah Nazhifah M. Thahir</td>
+                </tr>
+                <tr>
+                    <td>Tanggal Lahir</td>
+                    <td>03/08/2005</td>
+                </tr>
+                <tr>
+                    <td>Alamat</td>
+                    <td>Jl. Habib Muhammad Al Jufri</td>
+                </tr>
+                <tr>
+                    <td>Email</td>
+                    <td>aisyahnazhifah31@gmail.com</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section-container" id="aktivitas-section" title="Daftar Hobi dan Aktivitas">
+        <h2>Daftar Hobi atau Aktivitas Favorit</h2>
+
+        <h3>Aktivitas Favorit (Unordered List - <ul>)</h3>
+        <ul class="list-hobi">
+            <li>Suka bermain game</li>
+            <li>Suka membaca </li>
+            <li>Suka jalan jalan</li>
+        </ul>
+
+        <h3>Pekerjaan Rumah Tangga (Ordered List - <ol>)</h3>
+        <ol class="list-aktivitas">
+            <li>Mencuci piring</li>
+            <li>Menyapu lantai</li>
+            <li>Mencuci pakaian</li>
+        </ol>
+    </section>
+
+    <section class="section-container" id="form-section" title="Formulir Input Data">
+        <h2>Formulir Input Sederhana</h2>
+        
+        <form action="#" method="post" id="data-form">
+            
+            <label for="nama">Nama:</label><br>
+            <input type="text" id="nama" name="nama_form" required class="input-field"><br><br>
+            
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email_form" required class="input-field"><br><br>
+            
+            <label>Jenis Kelamin:</label><br>
+            <input type="radio" id="pria" name="jenis_kelamin" value="Pria" checked>
+            <label for="pria">Pria</label>
+            <input type="radio" id="wanita" name="jenis_kelamin" value="Wanita">
+            <label for="wanita">Wanita</label><br><br>
+            
+            <label>Hobi (Pilih minimal 3):</label><br>
+            <input type="checkbox" id="membaca" name="hobi_form[]" value="Membaca">
+            <label for="membaca">Membaca</label><br>
+            
+            <input type="checkbox" id="menulis" name="hobi_form[]" value="Menulis">
+            <label for="menulis">Menulis</label><br>
+            
+            <input type="checkbox" id="berenang" name="hobi_form[]" value="Berenang">
+            <label for="berenang">Berenang</label><br>
+            
+            <input type="checkbox" id="gaming" name="hobi_form[]" value="Gaming">
+            <label for="gaming">Gaming</label><br><br>
+            
+            <button type="submit" title="Tombol Kirim Data">Submit</button>
+        </form>
+    </section>
+    
+    </body>
+</html>
